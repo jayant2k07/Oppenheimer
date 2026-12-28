@@ -2,7 +2,6 @@
 
 A minimal, dark, multi-model AI chat console that runs in your browser, powered by [OpenRouter](https://openrouter.ai). Built with plain HTML, CSS and JavaScript: no framework, no build step, no backend.
 
-![OppenHeimer home screen](docs/screenshot.png)
 
 ## Features
 
